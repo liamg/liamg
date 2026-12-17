@@ -20,5 +20,3 @@ jobs:
         token: ${{ secrets.PROFILE_TOKEN }}
         feed_url: https://lia.mg/feed.xml
         twitter_username: liam_galvin
-        extra_repo: aquasecurity/tfsec
-        extra_repo_description: "Security scanner for your Terraform code. Acquired by Aqua Security in 2021."
