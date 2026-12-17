@@ -17,7 +17,7 @@ jobs:
     - uses: actions/checkout@v4
     - uses: liamg/github-profile-terminal-action@v2
       with:
-        token: ${{ secrets.GITHUB_TOKEN }}
+        token: ${{ secrets.PROFILE_TOKEN }}
         feed_url: https://lia.mg/feed.xml
         twitter_username: liam_galvin
         extra_repo: aquasecurity/tfsec
