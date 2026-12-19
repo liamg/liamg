@@ -32,11 +32,11 @@
     "2026-12-16": 17277,
     "2026-12-17": 17307,
     "2026-12-18": 17340,
-    "2026-12-19": 17341
+    "2026-12-19": 17343
   },
   "latest_follower": {
-    "login": "dbrrt",
-    "seen": "2026-12-18T21:04:34.195801862Z"
+    "login": "rmbuan",
+    "seen": "2026-12-19T09:05:26.183476966Z"
   },
   "followers": [
     "0-vortex",
@@ -1250,6 +1250,7 @@
     "rjonczy",
     "rjsamra",
     "rjvkn",
+    "rmbuan",
     "robertmin1",
     "robshee81",
     "rodrigoascen",
